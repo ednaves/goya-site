@@ -175,7 +175,7 @@ const escritorioLd = {
 };
 function seo({ titulo, descricao, url, imagem, dados }) {
   return [
-    `<title>${esc(titulo)}</title>`,
+    `<title>Goya Terra</title>`,
     `<meta name="description" content="${esc(descricao)}">`,
     `<link rel="canonical" href="${esc(url)}">`,
     `<meta property="og:type" content="website">`,
@@ -203,7 +203,7 @@ const montaPagina = (cabecalho, extra = h => h) =>
 
 // Página inicial
 await fs.writeFile(path.join(SAIDA, "index.html"),
-  montaPagina(seo({ titulo: "Goya Arquitetura — arquitetura em terra e taipa de pilão", descricao: DESCRICAO, url: SITE_URL, imagem: aberturaOg,
+  montaPagina(seo({ titulo: "Goya Terra", descricao: DESCRICAO, url: SITE_URL, imagem: aberturaOg,
     dados: [escritorioLd, { "@type": "WebSite", "@id": SITE_URL + "#site", url: SITE_URL, name: ESCRITORIO.nome, inLanguage: "pt-BR", publisher: { "@id": SITE_URL + "#escritorio" } }] })));
 
 // Uma página por projeto. O conteúdo já vem escrito no HTML (Google lê mesmo sem rodar o JavaScript);
@@ -251,7 +251,7 @@ for (const p of projetos) {
 
 // Endereço inexistente: volta para o início
 await fs.writeFile(path.join(SAIDA, "404.html"),
-  `<!DOCTYPE html><meta charset="utf-8"><title>Goya Arquitetura</title><meta http-equiv="refresh" content="0; url=${BASE}"><a href="${BASE}">Goya Arquitetura</a>`);
+  `<!DOCTYPE html><meta charset="utf-8"><title>Goya Terra</title><meta http-equiv="refresh" content="0; url=${BASE}"><a href="${BASE}">Goya Arquitetura</a>`);
 
 // ---------- 5. Sitemap e robots ----------
 const hoje = new Date().toISOString().slice(0, 10);

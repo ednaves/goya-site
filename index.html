@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!--BASE-->
 <!--SEO:inicio-->
-<title>Goya Arquitetura</title>
+<title>Goya Terra</title>
 <meta name="description" content="Goya Arquitetura: projeto, construção e consultoria em taipa de pilão e arquitetura com terra.">
 <!--SEO:fim-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Ancizar+Sans:wght@300..700&display=swap" rel="stylesheet">
-<link rel="icon" href="imagens/site/favicon-goya-v2.svg" type="image/svg+xml">
-<link rel="icon" href="imagens/site/favicon-goya-v2-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="imagens/site/apple-touch-icon-goya-v2.png">
+<link rel="icon" href="imagens/site/favicon-gt.svg" type="image/svg+xml">
+<link rel="icon" href="imagens/site/favicon-gt-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="imagens/site/apple-touch-icon-gt.png">
 <style>
   :root {
     /* Paleta Goya Terra */
@@ -403,7 +403,7 @@
     </div>
 
     <div class="claim">
-      <h1 class="rv">Arquitetura feita de <em>terra</em>, do desenho ao canteiro.</h1>
+      <h1 class="rv">Do primeiro traço à última <em>parede</em>.</h1>
       <p class="rv" style="--d:.15s">Uma década construindo em taipa de pilão na Austrália, agora aplicada ao contexto brasileiro. Projetos detalhados para a materialidade da terra, obras acompanhadas de perto e equipes capacitadas no local.</p>
     </div>
 
@@ -527,8 +527,8 @@
   <section id="projeto"></section>
 
   <footer>
-    <span>© Goya Arquitetura</span>
-    <span>Taipa de pilão e arquitetura com terra</span>
+    <span>© Goya Terra</span>
+    <span>Do primeiro traço à última parede</span>
   </footer>
 </main>
 
@@ -639,7 +639,7 @@
     if (i < 0) return false;
     const p = projetos[i], next = projetos[(i + 1) % projetos.length];
     const outros = projetos.filter(o => o !== p).sort((a, b) => (b.cat === p.cat) - (a.cat === p.cat)).slice(0, 3);
-    document.title = `${p.nome} | Goya Arquitetura`;
+    document.title = "Goya Terra";
     detail.innerHTML = `
       <div class="d-head">
         <a href="#projetos" class="back">← Projetos</a>
@@ -880,7 +880,7 @@
   ["wheel", "touchstart", "keydown"].forEach(ev => addEventListener(ev, () => cancelAnimationFrame(scrollAnim), { passive: true }));
   function showOnepage() {
     document.body.classList.remove("detail");
-    document.title = "Goya Arquitetura";
+    document.title = "Goya Terra";
     animaMarca();
   }
   // Qual projeto está no endereço? projetos/<nome>/ (ou o formato antigo #projeto/<nome>)
